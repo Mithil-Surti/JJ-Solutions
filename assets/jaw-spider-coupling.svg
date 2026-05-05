@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <radialGradient id="hubL" cx="45%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#c8d0dc"/>
+      <stop offset="45%" stop-color="#8090a4"/>
+      <stop offset="100%" stop-color="#3c4454"/>
+    </radialGradient>
+    <radialGradient id="hubR" cx="55%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#c8d0dc"/>
+      <stop offset="45%" stop-color="#8090a4"/>
+      <stop offset="100%" stop-color="#3c4454"/>
+    </radialGradient>
+    <radialGradient id="spiderGrad" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#f5a623"/>
+      <stop offset="50%" stop-color="#d4820a"/>
+      <stop offset="100%" stop-color="#8a5200"/>
+    </radialGradient>
+    <radialGradient id="boreD" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a1e28"/>
+      <stop offset="100%" stop-color="#0a0c12"/>
+    </radialGradient>
+    <filter id="dropshadow">
+      <feDropShadow dx="3" dy="7" stdDeviation="7" flood-color="#00000055"/>
+    </filter>
+    <linearGradient id="shaftMetal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4a5060"/>
+      <stop offset="25%" stop-color="#b8c0cc"/>
+      <stop offset="55%" stop-color="#7a8090"/>
+      <stop offset="100%" stop-color="#4a5060"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="300" fill="#eef0f4" rx="12"/>
+
+  <!-- Ground shadow -->
+  <ellipse cx="200" cy="268" rx="115" ry="13" fill="#00000020"/>
+
+  <!-- Left shaft -->
+  <rect x="28" y="135" width="68" height="30" rx="4" fill="url(#shaftMetal)" filter="url(#dropshadow)"/>
+  <rect x="28" y="139" width="68" height="4" rx="1" fill="#ffffff30"/>
+
+  <!-- Right shaft -->
+  <rect x="304" y="135" width="68" height="30" rx="4" fill="url(#shaftMetal)" filter="url(#dropshadow)"/>
+  <rect x="304" y="139" width="68" height="4" rx="1" fill="#ffffff30"/>
+
+  <!-- Left hub - main body -->
+  <ellipse cx="140" cy="150" rx="56" ry="56" fill="url(#hubL)" filter="url(#dropshadow)"/>
+  <!-- Jaw fingers (3 jaws) -->
+  <path d="M140,94 L152,118 L128,118 Z" fill="#6a7484" stroke="#4a5464" stroke-width="1.5"/>
+  <path d="M188,178 L164,166 L176,144 Z" fill="#6a7484" stroke="#4a5464" stroke-width="1.5"/>
+  <path d="M92,178 L116,166 L104,144 Z" fill="#6a7484" stroke="#4a5464" stroke-width="1.5"/>
+  <!-- Hub face highlight -->
+  <ellipse cx="132" cy="138" rx="26" ry="18" fill="#ffffff15"/>
+  <!-- Hub bore -->
+  <ellipse cx="140" cy="150" rx="20" ry="20" fill="url(#boreD)"/>
+  <ellipse cx="140" cy="150" rx="20" ry="20" fill="none" stroke="#ffffff30" stroke-width="1.5"/>
+  <!-- Keyway -->
+  <rect x="130" y="130" width="20" height="10" rx="2" fill="#12151e"/>
+  <!-- Hub edge -->
+  <ellipse cx="140" cy="150" rx="56" ry="56" fill="none" stroke="#5a6474" stroke-width="2"/>
+
+  <!-- Spider element (polyurethane - orange/yellow) -->
+  <ellipse cx="200" cy="150" rx="32" ry="32" fill="url(#spiderGrad)" filter="url(#dropshadow)"/>
+  <!-- Spider lobes -->
+  <path d="M200,118 Q212,130 212,150 Q212,170 200,182 Q188,170 188,150 Q188,130 200,118Z" fill="#e8920a" opacity="0.7"/>
+  <path d="M168,132 Q182,136 190,150 Q182,164 168,168 Q162,154 162,150 Q162,146 168,132Z" fill="#e8920a" opacity="0.7"/>
+  <path d="M232,132 Q218,136 210,150 Q218,164 232,168 Q238,154 238,150 Q238,146 232,132Z" fill="#e8920a" opacity="0.7"/>
+  <!-- Spider center -->
+  <ellipse cx="200" cy="150" rx="14" ry="14" fill="#c07008"/>
+  <ellipse cx="200" cy="150" rx="8" ry="8" fill="#8a5200"/>
+  <!-- Spider highlight -->
+  <ellipse cx="194" cy="142" rx="10" ry="7" fill="#ffffff25"/>
+  <!-- Spider edge -->
+  <ellipse cx="200" cy="150" rx="32" ry="32" fill="none" stroke="#b06800" stroke-width="1.5"/>
+
+  <!-- Right hub - main body -->
+  <ellipse cx="260" cy="150" rx="56" ry="56" fill="url(#hubR)" filter="url(#dropshadow)"/>
+  <!-- Jaw fingers (3 jaws, offset 60deg) -->
+  <path d="M260,94 L272,118 L248,118 Z" fill="#6a7484" stroke="#4a5464" stroke-width="1.5"/>
+  <path d="M308,178 L284,166 L296,144 Z" fill="#6a7484" stroke="#4a5464" stroke-width="1.5"/>
+  <path d="M212,178 L236,166 L224,144 Z" fill="#6a7484" stroke="#4a5464" stroke-width="1.5"/>
+  <!-- Hub face highlight -->
+  <ellipse cx="252" cy="138" rx="26" ry="18" fill="#ffffff15"/>
+  <!-- Hub bore -->
+  <ellipse cx="260" cy="150" rx="20" ry="20" fill="url(#boreD)"/>
+  <ellipse cx="260" cy="150" rx="20" ry="20" fill="none" stroke="#ffffff30" stroke-width="1.5"/>
+  <!-- Keyway -->
+  <rect x="250" y="130" width="20" height="10" rx="2" fill="#12151e"/>
+  <!-- Hub edge -->
+  <ellipse cx="260" cy="150" rx="56" ry="56" fill="none" stroke="#5a6474" stroke-width="2"/>
+
+  <!-- Label -->
+  <rect x="110" y="222" width="180" height="28" rx="6" fill="#1a2035cc"/>
+  <text x="200" y="237" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#ffa020" letter-spacing="1">JAW / SPIDER COUPLING</text>
+  <text x="200" y="248" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#c0c8d8">Polyurethane Spider Element</text>
+</svg>

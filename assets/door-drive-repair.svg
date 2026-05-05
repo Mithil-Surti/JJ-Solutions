@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="enclosureRed" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c83030"/>
+      <stop offset="40%" stop-color="#a02020"/>
+      <stop offset="100%" stop-color="#701010"/>
+    </linearGradient>
+    <linearGradient id="enclosureBeige" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d4c89a"/>
+      <stop offset="50%" stop-color="#b8a870"/>
+      <stop offset="100%" stop-color="#8a7840"/>
+    </linearGradient>
+    <linearGradient id="pcbGreen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a5a2a"/>
+      <stop offset="100%" stop-color="#0e3018"/>
+    </linearGradient>
+    <filter id="ds4">
+      <feDropShadow dx="5" dy="10" stdDeviation="10" flood-color="#00000066"/>
+    </filter>
+    <filter id="glow2">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="connGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4a5060"/>
+      <stop offset="100%" stop-color="#2a2e38"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="300" fill="#f2f4f8" rx="12"/>
+
+  <!-- Ground shadow -->
+  <ellipse cx="200" cy="272" rx="130" ry="14" fill="#00000025"/>
+
+  <!-- Main enclosure - red top section (like Fermator VVVF) -->
+  <rect x="55" y="50" width="290" height="90" rx="8" fill="url(#enclosureRed)" filter="url(#ds4)"/>
+  <!-- Enclosure top highlight -->
+  <rect x="55" y="50" width="290" height="12" rx="8" fill="#ffffff20"/>
+  <!-- Mounting flanges -->
+  <rect x="42" y="62" width="18" height="30" rx="3" fill="#8a1818"/>
+  <circle cx="51" cy="77" r="5" fill="#3a0808" stroke="#aa2222" stroke-width="1"/>
+  <rect x="340" y="62" width="18" height="30" rx="3" fill="#8a1818"/>
+  <circle cx="349" cy="77" r="5" fill="#3a0808" stroke="#aa2222" stroke-width="1"/>
+
+  <!-- Brand label on red section -->
+  <rect x="70" y="60" width="120" height="22" rx="3" fill="#ffffff15"/>
+  <text x="130" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" letter-spacing="1">Fermator</text>
+  <!-- Model text -->
+  <rect x="200" y="60" width="130" height="22" rx="3" fill="#00000020"/>
+  <text x="265" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#ffcccc">VVVF4+ Smart</text>
+
+  <!-- Status LEDs on red section -->
+  <circle cx="80" cy="104" r="6" fill="#00ff44" filter="url(#glow2)"/>
+  <text x="80" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#ffaaaa">PWR</text>
+  <circle cx="104" cy="104" r="6" fill="#ffaa00" filter="url(#glow2)"/>
+  <text x="104" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#ffaaaa">RUN</text>
+  <circle cx="128" cy="104" r="6" fill="#ff2222" filter="url(#glow2)"/>
+  <text x="128" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#ffaaaa">FLT</text>
+
+  <!-- Connector ports on red section -->
+  <rect x="200" y="92" width="130" height="36" rx="4" fill="#5a0808"/>
+  <text x="265" y="104" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#ffaaaa">MOTOR / ENCODER</text>
+  <!-- Connector pins -->
+  <rect x="208" y="108" width="8" height="14" rx="2" fill="#2a2e38" stroke="#6a7080" stroke-width="1"/>
+  <rect x="220" y="108" width="8" height="14" rx="2" fill="#2a2e38" stroke="#6a7080" stroke-width="1"/>
+  <rect x="232" y="108" width="8" height="14" rx="2" fill="#2a2e38" stroke="#6a7080" stroke-width="1"/>
+  <rect x="244" y="108" width="8" height="14" rx="2" fill="#2a2e38" stroke="#6a7080" stroke-width="1"/>
+  <rect x="256" y="108" width="8" height="14" rx="2" fill="#2a2e38" stroke="#6a7080" stroke-width="1"/>
+  <rect x="268" y="108" width="8" height="14" rx="2" fill="#2a2e38" stroke="#6a7080" stroke-width="1"/>
+  <rect x="280" y="108" width="8" height="14" rx="2" fill="#2a2e38" stroke="#6a7080" stroke-width="1"/>
+  <rect x="292" y="108" width="8" height="14" rx="2" fill="#2a2e38" stroke="#6a7080" stroke-width="1"/>
+  <rect x="304" y="108" width="8" height="14" rx="2" fill="#2a2e38" stroke="#6a7080" stroke-width="1"/>
+  <rect x="316" y="108" width="8" height="14" rx="2" fill="#2a2e38" stroke="#6a7080" stroke-width="1"/>
+
+  <!-- Red enclosure edge -->
+  <rect x="55" y="50" width="290" height="90" rx="8" fill="none" stroke="#8a1818" stroke-width="2"/>
+
+  <!-- Main enclosure - beige/PCB section -->
+  <rect x="55" y="140" width="290" height="110" rx="8" fill="url(#enclosureBeige)" filter="url(#ds4)"/>
+  <!-- PCB inside beige section -->
+  <rect x="68" y="152" width="264" height="86" rx="4" fill="url(#pcbGreen)"/>
+
+  <!-- PCB components -->
+  <!-- Large capacitors -->
+  <ellipse cx="90" cy="185" rx="10" ry="16" fill="#2a5a7a" stroke="#4a8aaa" stroke-width="1.5"/>
+  <text x="90" y="189" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#aaddff">+</text>
+  <ellipse cx="116" cy="185" rx="10" ry="16" fill="#2a5a7a" stroke="#4a8aaa" stroke-width="1.5"/>
+  <text x="116" y="189" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#aaddff">+</text>
+  <ellipse cx="142" cy="185" rx="10" ry="16" fill="#7a2a2a" stroke="#aa4a4a" stroke-width="1.5"/>
+  <text x="142" y="189" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#ffaaaa">+</text>
+
+  <!-- Transformer/inductor -->
+  <rect x="162" y="162" width="40" height="36" rx="3" fill="#3a3a1a" stroke="#6a6a3a" stroke-width="1.5"/>
+  <text x="182" y="183" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#aaaa44">XFMR</text>
+
+  <!-- IGBT module -->
+  <rect x="212" y="158" width="50" height="44" rx="3" fill="#1a1a2a" stroke="#4a4a6a" stroke-width="1.5"/>
+  <text x="237" y="178" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="700" fill="#8888cc">IGBT</text>
+  <text x="237" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#6666aa">MODULE</text>
+  <!-- IGBT pins -->
+  <line x1="218" y1="202" x2="218" y2="210" stroke="#8a9298" stroke-width="1.5"/>
+  <line x1="228" y1="202" x2="228" y2="210" stroke="#8a9298" stroke-width="1.5"/>
+  <line x1="238" y1="202" x2="238" y2="210" stroke="#8a9298" stroke-width="1.5"/>
+  <line x1="248" y1="202" x2="248" y2="210" stroke="#8a9298" stroke-width="1.5"/>
+  <line x1="258" y1="202" x2="258" y2="210" stroke="#8a9298" stroke-width="1.5"/>
+
+  <!-- Microcontroller -->
+  <rect x="272" y="162" width="44" height="44" rx="2" fill="#0a0a1a" stroke="#3a3a5a" stroke-width="1"/>
+  <text x="294" y="182" text-anchor="middle" font-family="monospace" font-size="7" fill="#6a8aaa">MCU</text>
+  <text x="294" y="194" text-anchor="middle" font-family="monospace" font-size="6" fill="#4a6a8a">ARM</text>
+  <!-- MCU pins -->
+  <line x1="272" y1="170" x2="264" y2="170" stroke="#6a7080" stroke-width="1"/>
+  <line x1="272" y1="178" x2="264" y2="178" stroke="#6a7080" stroke-width="1"/>
+  <line x1="272" y1="186" x2="264" y2="186" stroke="#6a7080" stroke-width="1"/>
+  <line x1="316" y1="170" x2="324" y2="170" stroke="#6a7080" stroke-width="1"/>
+  <line x1="316" y1="178" x2="324" y2="178" stroke="#6a7080" stroke-width="1"/>
+  <line x1="316" y1="186" x2="324" y2="186" stroke="#6a7080" stroke-width="1"/>
+
+  <!-- PCB traces -->
+  <line x1="68" y1="220" x2="332" y2="220" stroke="#00aa44" stroke-width="1" opacity="0.5"/>
+  <line x1="68" y1="228" x2="332" y2="228" stroke="#00aa44" stroke-width="1" opacity="0.5"/>
+
+  <!-- Beige section connectors (bottom) -->
+  <rect x="68" y="232" width="264" height="12" rx="3" fill="#7a6830"/>
+  <text x="200" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#e8d890">CONTROL TERMINALS</text>
+
+  <!-- Beige enclosure edge -->
+  <rect x="55" y="140" width="290" height="110" rx="8" fill="none" stroke="#8a7030" stroke-width="2"/>
+
+  <!-- CE / safety marks -->
+  <text x="340" y="165" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#8a7030">CE</text>
+  <text x="340" y="178" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#8a7030">⚡</text>
+
+  <!-- Label banner -->
+  <rect x="80" y="262" width="240" height="26" rx="6" fill="#8a1818cc"/>
+  <text x="200" y="277" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff" letter-spacing="1">FERMATOR DOOR DRIVE REPAIR</text>
+  <text x="200" y="287" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#ffaaaa">VVVF4+ · VVVF5+ · Wittur Models</text>
+</svg>

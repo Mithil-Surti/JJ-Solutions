@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="panelBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c8ccd4"/>
+      <stop offset="100%" stop-color="#9098a4"/>
+    </linearGradient>
+    <linearGradient id="panelInner" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e8eaf0"/>
+      <stop offset="100%" stop-color="#c0c4cc"/>
+    </linearGradient>
+    <linearGradient id="plcGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2a3a5a"/>
+      <stop offset="100%" stop-color="#1a2438"/>
+    </linearGradient>
+    <linearGradient id="hmiGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a2030"/>
+      <stop offset="100%" stop-color="#0e1420"/>
+    </linearGradient>
+    <radialGradient id="hmiScreen" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a4a8a"/>
+      <stop offset="100%" stop-color="#0a1a3a"/>
+    </radialGradient>
+    <filter id="ds5">
+      <feDropShadow dx="4" dy="8" stdDeviation="8" flood-color="#00000055"/>
+    </filter>
+    <filter id="glow3">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="dinRail" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c0c8d4"/>
+      <stop offset="50%" stop-color="#8090a0"/>
+      <stop offset="100%" stop-color="#5a6474"/>
+    </linearGradient>
+    <linearGradient id="mcbGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2a3a4a"/>
+      <stop offset="100%" stop-color="#1a2030"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="300" fill="#e8eaf0" rx="12"/>
+
+  <!-- Ground shadow -->
+  <ellipse cx="200" cy="278" rx="140" ry="12" fill="#00000022"/>
+
+  <!-- Panel enclosure outer -->
+  <rect x="30" y="20" width="340" height="250" rx="10" fill="url(#panelBody)" filter="url(#ds5)"/>
+  <!-- Panel door frame -->
+  <rect x="38" y="28" width="324" height="234" rx="6" fill="url(#panelInner)"/>
+  <!-- Panel inner background -->
+  <rect x="44" y="34" width="312" height="222" rx="4" fill="#d8dce4"/>
+
+  <!-- DIN Rail top -->
+  <rect x="50" y="44" width="300" height="8" rx="2" fill="url(#dinRail)"/>
+  <rect x="50" y="46" width="300" height="2" fill="#ffffff50"/>
+
+  <!-- MCBs / Circuit breakers on top DIN rail -->
+  <rect x="56" y="52" width="18" height="36" rx="3" fill="url(#mcbGrad)" stroke="#3a4a5a" stroke-width="1"/>
+  <rect x="59" y="56" width="12" height="6" rx="1" fill="#4a9eff"/>
+  <rect x="62" y="66" width="6" height="14" rx="2" fill="#cc2222"/>
+  <text x="65" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#6a8aaa">MCB</text>
+
+  <rect x="78" y="52" width="18" height="36" rx="3" fill="url(#mcbGrad)" stroke="#3a4a5a" stroke-width="1"/>
+  <rect x="81" y="56" width="12" height="6" rx="1" fill="#4a9eff"/>
+  <rect x="84" y="66" width="6" height="14" rx="2" fill="#226622"/>
+  <text x="87" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#6a8aaa">MCB</text>
+
+  <rect x="100" y="52" width="18" height="36" rx="3" fill="url(#mcbGrad)" stroke="#3a4a5a" stroke-width="1"/>
+  <rect x="103" y="56" width="12" height="6" rx="1" fill="#4a9eff"/>
+  <rect x="106" y="66" width="6" height="14" rx="2" fill="#cc2222"/>
+
+  <!-- Contactor -->
+  <rect x="126" y="48" width="30" height="44" rx="3" fill="#1a2a3a" stroke="#3a4a5a" stroke-width="1.5"/>
+  <rect x="130" y="52" width="22" height="14" rx="2" fill="#2a4a6a"/>
+  <text x="141" y="63" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#4a9eff">CONT</text>
+  <rect x="130" y="70" width="22" height="16" rx="2" fill="#0a1a2a"/>
+  <!-- Contactor terminals -->
+  <circle cx="134" cy="86" r="3" fill="#8a9298" stroke="#c0c8d4" stroke-width="1"/>
+  <circle cx="141" cy="86" r="3" fill="#8a9298" stroke="#c0c8d4" stroke-width="1"/>
+  <circle cx="148" cy="86" r="3" fill="#8a9298" stroke="#c0c8d4" stroke-width="1"/>
+
+  <!-- SMPS Power supply -->
+  <rect x="164" y="44" width="50" height="52" rx="4" fill="#1a2030" stroke="#3a4050" stroke-width="1.5"/>
+  <rect x="168" y="48" width="42" height="20" rx="2" fill="#0a1020"/>
+  <text x="189" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="700" fill="#4a9eff">24VDC</text>
+  <text x="189" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#6a8aaa">SMPS</text>
+  <!-- SMPS LED -->
+  <circle cx="200" cy="82" r="4" fill="#00ff44" filter="url(#glow3)"/>
+  <!-- SMPS terminals -->
+  <rect x="168" y="86" width="42" height="8" rx="2" fill="#0a0e18"/>
+  <circle cx="176" cy="90" r="3" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+  <circle cx="186" cy="90" r="3" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+  <circle cx="196" cy="90" r="3" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+  <circle cx="206" cy="90" r="3" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+
+  <!-- Relay modules -->
+  <rect x="222" y="48" width="20" height="44" rx="3" fill="#2a1a3a" stroke="#4a3a5a" stroke-width="1"/>
+  <rect x="225" y="52" width="14" height="10" rx="2" fill="#4a2a6a"/>
+  <text x="232" y="61" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#cc88ff">RLY</text>
+  <circle cx="232" cy="76" r="4" fill="#ffaa00" filter="url(#glow3)"/>
+
+  <rect x="246" y="48" width="20" height="44" rx="3" fill="#2a1a3a" stroke="#4a3a5a" stroke-width="1"/>
+  <rect x="249" y="52" width="14" height="10" rx="2" fill="#4a2a6a"/>
+  <text x="256" y="61" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#cc88ff">RLY</text>
+  <circle cx="256" cy="76" r="4" fill="#00ff44" filter="url(#glow3)"/>
+
+  <!-- Terminal blocks -->
+  <rect x="274" y="48" width="70" height="44" rx="3" fill="#1a1e28" stroke="#3a3e48" stroke-width="1"/>
+  <text x="309" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#6a8aaa">TERMINALS</text>
+  <circle cx="282" cy="74" r="3" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+  <circle cx="292" cy="74" r="3" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+  <circle cx="302" cy="74" r="3" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+  <circle cx="312" cy="74" r="3" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+  <circle cx="322" cy="74" r="3" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+  <circle cx="332" cy="74" r="3" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+  <circle cx="282" cy="84" r="3" fill="#cc2222" stroke="#ff4444" stroke-width="1"/>
+  <circle cx="292" cy="84" r="3" fill="#1a1a1a" stroke="#4a4a4a" stroke-width="1"/>
+  <circle cx="302" cy="84" r="3" fill="#226622" stroke="#44aa44" stroke-width="1"/>
+  <circle cx="312" cy="84" r="3" fill="#226622" stroke="#44aa44" stroke-width="1"/>
+  <circle cx="322" cy="84" r="3" fill="#cc2222" stroke="#ff4444" stroke-width="1"/>
+  <circle cx="332" cy="84" r="3" fill="#1a1a1a" stroke="#4a4a4a" stroke-width="1"/>
+
+  <!-- DIN Rail middle -->
+  <rect x="50" y="104" width="300" height="8" rx="2" fill="url(#dinRail)"/>
+
+  <!-- PLC unit -->
+  <rect x="56" y="112" width="100" height="80" rx="5" fill="url(#plcGrad)" filter="url(#ds5)"/>
+  <rect x="56" y="112" width="100" height="18" rx="5" fill="#3a4a6a"/>
+  <text x="106" y="125" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#4a9eff" letter-spacing="1">SIEMENS S7</text>
+  <!-- PLC status LEDs -->
+  <circle cx="68" cy="138" r="4" fill="#00ff44" filter="url(#glow3)"/>
+  <text x="68" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#6a8aaa">RUN</text>
+  <circle cx="84" cy="138" r="4" fill="#ffaa00" filter="url(#glow3)"/>
+  <text x="84" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#6a8aaa">ERR</text>
+  <!-- PLC I/O connectors -->
+  <rect x="100" y="130" width="48" height="50" rx="3" fill="#0a1020"/>
+  <text x="124" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#4a6a8a">I/O</text>
+  <line x1="104" y1="146" x2="144" y2="146" stroke="#3a4a5a" stroke-width="1"/>
+  <circle cx="108" cy="152" r="2.5" fill="#4a9eff"/>
+  <circle cx="116" cy="152" r="2.5" fill="#4a9eff"/>
+  <circle cx="124" cy="152" r="2.5" fill="#4a9eff"/>
+  <circle cx="132" cy="152" r="2.5" fill="#4a9eff"/>
+  <circle cx="140" cy="152" r="2.5" fill="#4a9eff"/>
+  <circle cx="108" cy="162" r="2.5" fill="#ff4444"/>
+  <circle cx="116" cy="162" r="2.5" fill="#ff4444"/>
+  <circle cx="124" cy="162" r="2.5" fill="#44aa44"/>
+  <circle cx="132" cy="162" r="2.5" fill="#44aa44"/>
+  <circle cx="140" cy="162" r="2.5" fill="#44aa44"/>
+  <circle cx="108" cy="172" r="2.5" fill="#5a6474"/>
+  <circle cx="116" cy="172" r="2.5" fill="#5a6474"/>
+  <circle cx="124" cy="172" r="2.5" fill="#5a6474"/>
+  <circle cx="132" cy="172" r="2.5" fill="#5a6474"/>
+  <circle cx="140" cy="172" r="2.5" fill="#5a6474"/>
+
+  <!-- HMI Touch Panel -->
+  <rect x="170" y="108" width="120" height="90" rx="6" fill="url(#hmiGrad)" filter="url(#ds5)"/>
+  <rect x="174" y="112" width="112" height="72" rx="4" fill="url(#hmiScreen)"/>
+  <!-- HMI screen content -->
+  <rect x="178" y="116" width="104" height="64" rx="2" fill="#0a1a3a"/>
+  <!-- Screen graph/chart -->
+  <polyline points="182,168 196,152 210,158 224,140 238,148 252,132 266,138 278,128" fill="none" stroke="#4a9eff" stroke-width="2"/>
+  <polyline points="182,168 196,160 210,164 224,156 238,160 252,150 266,154 278,148" fill="none" stroke="#00ff88" stroke-width="1.5"/>
+  <!-- Screen labels -->
+  <text x="230" y="128" text-anchor="middle" font-family="monospace" font-size="7" fill="#4a9eff">DRIVE STATUS</text>
+  <!-- Screen grid lines -->
+  <line x1="182" y1="140" x2="278" y2="140" stroke="#1a3a5a" stroke-width="0.5"/>
+  <line x1="182" y1="152" x2="278" y2="152" stroke="#1a3a5a" stroke-width="0.5"/>
+  <line x1="182" y1="164" x2="278" y2="164" stroke="#1a3a5a" stroke-width="0.5"/>
+  <!-- HMI buttons below screen -->
+  <circle cx="182" cy="192" r="5" fill="#cc2222" stroke="#ff4444" stroke-width="1"/>
+  <circle cx="196" cy="192" r="5" fill="#226622" stroke="#44aa44" stroke-width="1"/>
+  <circle cx="210" cy="192" r="5" fill="#2a4a6a" stroke="#4a6a8a" stroke-width="1"/>
+  <circle cx="224" cy="192" r="5" fill="#2a4a6a" stroke="#4a6a8a" stroke-width="1"/>
+  <!-- HMI brand -->
+  <text x="258" y="196" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#4a6a8a">HMI</text>
+
+  <!-- AC Drive in panel -->
+  <rect x="300" y="108" width="50" height="90" rx="4" fill="#1a2030" filter="url(#ds5)"/>
+  <rect x="300" y="108" width="50" height="20" rx="4" fill="#2a3a5a"/>
+  <text x="325" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" font-weight="700" fill="#4a9eff">VFD</text>
+  <!-- VFD display -->
+  <rect x="304" y="132" width="42" height="22" rx="2" fill="#0a1a0e"/>
+  <text x="325" y="147" text-anchor="middle" font-family="monospace" font-size="11" fill="#00ff88" filter="url(#glow3)">50Hz</text>
+  <!-- VFD buttons -->
+  <circle cx="312" cy="164" r="5" fill="#cc2222" stroke="#ff4444" stroke-width="1"/>
+  <circle cx="325" cy="164" r="5" fill="#226622" stroke="#44aa44" stroke-width="1"/>
+  <circle cx="338" cy="164" r="5" fill="#2a4a6a" stroke="#4a6a8a" stroke-width="1"/>
+  <!-- VFD terminals -->
+  <rect x="304" y="174" width="42" height="20" rx="2" fill="#0a0e18"/>
+  <circle cx="312" cy="184" r="3" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+  <circle cx="322" cy="184" r="3" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+  <circle cx="332" cy="184" r="3" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+  <circle cx="342" cy="184" r="3" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+
+  <!-- Wiring duct -->
+  <rect x="50" y="202" width="300" height="16" rx="3" fill="#8a9298" stroke="#6a7280" stroke-width="1"/>
+  <text x="200" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#e0e8f0">CABLE DUCT</text>
+  <!-- Wires -->
+  <line x1="80" y1="218" x2="80" y2="240" stroke="#cc2222" stroke-width="2"/>
+  <line x1="90" y1="218" x2="90" y2="240" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="100" y1="218" x2="100" y2="240" stroke="#226622" stroke-width="2"/>
+  <line x1="110" y1="218" x2="110" y2="240" stroke="#226622" stroke-width="2"/>
+  <line x1="120" y1="218" x2="120" y2="240" stroke="#cc2222" stroke-width="2"/>
+  <line x1="200" y1="218" x2="200" y2="240" stroke="#4a9eff" stroke-width="2"/>
+  <line x1="210" y1="218" x2="210" y2="240" stroke="#4a9eff" stroke-width="2"/>
+  <line x1="300" y1="218" x2="300" y2="240" stroke="#ffaa00" stroke-width="2"/>
+  <line x1="310" y1="218" x2="310" y2="240" stroke="#ffaa00" stroke-width="2"/>
+
+  <!-- Bottom terminal strip -->
+  <rect x="50" y="240" width="300" height="12" rx="2" fill="#1a1e28" stroke="#3a3e48" stroke-width="1"/>
+  <text x="200" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#6a8aaa">OUTPUT TERMINALS</text>
+
+  <!-- Panel label -->
+  <rect x="90" y="258" width="220" height="26" rx="6" fill="#1a2a4acc"/>
+  <text x="200" y="273" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#4a9eff" letter-spacing="1">AUTOMATION CONTROL PANEL</text>
+  <text x="200" y="283" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#6a8aaa">PLC · HMI · VFD · Wiring · Integration</text>
+</svg>

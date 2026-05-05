@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d0d8e4"/>
+      <stop offset="35%" stop-color="#9aa4b4"/>
+      <stop offset="70%" stop-color="#6a7484"/>
+      <stop offset="100%" stop-color="#4a5464"/>
+    </linearGradient>
+    <linearGradient id="clampGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5a6474"/>
+      <stop offset="40%" stop-color="#c0c8d4"/>
+      <stop offset="70%" stop-color="#8a9298"/>
+      <stop offset="100%" stop-color="#5a6474"/>
+    </linearGradient>
+    <radialGradient id="boreE" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a1e28"/>
+      <stop offset="100%" stop-color="#080a10"/>
+    </radialGradient>
+    <filter id="ds2">
+      <feDropShadow dx="3" dy="6" stdDeviation="6" flood-color="#00000055"/>
+    </filter>
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b0bac8"/>
+      <stop offset="50%" stop-color="#7a8494"/>
+      <stop offset="100%" stop-color="#4a5464"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="300" fill="#edf0f5" rx="12"/>
+
+  <!-- Ground shadow -->
+  <ellipse cx="200" cy="262" rx="100" ry="11" fill="#00000020"/>
+
+  <!-- Main coupling body - left hub -->
+  <rect x="80" y="118" width="72" height="64" rx="10" fill="url(#bodyGrad)" filter="url(#ds2)"/>
+  <!-- Clamp screw slot left -->
+  <rect x="80" y="148" width="72" height="4" rx="1" fill="#2a2e3a"/>
+  <!-- Clamp bolt left -->
+  <circle cx="152" cy="130" r="5" fill="#8a9298" stroke="#ffffff44" stroke-width="1"/>
+  <circle cx="152" cy="170" r="5" fill="#8a9298" stroke="#ffffff44" stroke-width="1"/>
+  <!-- Left hub bore -->
+  <ellipse cx="116" cy="150" rx="16" ry="16" fill="url(#boreE)"/>
+  <ellipse cx="116" cy="150" rx="16" ry="16" fill="none" stroke="#ffffff30" stroke-width="1.5"/>
+  <!-- Flat on bore -->
+  <rect x="100" y="142" width="6" height="16" rx="1" fill="#0a0c14"/>
+  <!-- Face highlight -->
+  <ellipse cx="108" cy="132" rx="18" ry="12" fill="#ffffff18"/>
+  <!-- Hub edge lines -->
+  <rect x="80" y="118" width="72" height="64" rx="10" fill="none" stroke="#5a6474" stroke-width="2"/>
+
+  <!-- Beam-cut flexible middle section -->
+  <rect x="152" y="126" width="96" height="48" rx="6" fill="url(#beamGrad)" filter="url(#ds2)"/>
+  <!-- Helical beam cuts -->
+  <path d="M162,126 Q175,150 162,174" fill="none" stroke="#1a1e28" stroke-width="3"/>
+  <path d="M176,126 Q189,150 176,174" fill="none" stroke="#1a1e28" stroke-width="3"/>
+  <path d="M190,126 Q203,150 190,174" fill="none" stroke="#1a1e28" stroke-width="3"/>
+  <path d="M204,126 Q217,150 204,174" fill="none" stroke="#1a1e28" stroke-width="3"/>
+  <path d="M218,126 Q231,150 218,174" fill="none" stroke="#1a1e28" stroke-width="3"/>
+  <path d="M232,126 Q245,150 232,174" fill="none" stroke="#1a1e28" stroke-width="3"/>
+  <!-- Beam section highlight -->
+  <rect x="152" y="126" width="96" height="10" rx="3" fill="#ffffff15"/>
+  <!-- Beam section edge -->
+  <rect x="152" y="126" width="96" height="48" rx="6" fill="none" stroke="#5a6474" stroke-width="1.5"/>
+
+  <!-- Main coupling body - right hub -->
+  <rect x="248" y="118" width="72" height="64" rx="10" fill="url(#bodyGrad)" filter="url(#ds2)"/>
+  <!-- Clamp screw slot right -->
+  <rect x="248" y="148" width="72" height="4" rx="1" fill="#2a2e3a"/>
+  <!-- Clamp bolt right -->
+  <circle cx="248" cy="130" r="5" fill="#8a9298" stroke="#ffffff44" stroke-width="1"/>
+  <circle cx="248" cy="170" r="5" fill="#8a9298" stroke="#ffffff44" stroke-width="1"/>
+  <!-- Right hub bore -->
+  <ellipse cx="284" cy="150" rx="16" ry="16" fill="url(#boreE)"/>
+  <ellipse cx="284" cy="150" rx="16" ry="16" fill="none" stroke="#ffffff30" stroke-width="1.5"/>
+  <!-- Flat on bore -->
+  <rect x="294" y="142" width="6" height="16" rx="1" fill="#0a0c14"/>
+  <!-- Face highlight -->
+  <ellipse cx="276" cy="132" rx="18" ry="12" fill="#ffffff18"/>
+  <!-- Hub edge lines -->
+  <rect x="248" y="118" width="72" height="64" rx="10" fill="none" stroke="#5a6474" stroke-width="2"/>
+
+  <!-- Dimension arrows -->
+  <line x1="80" y1="200" x2="320" y2="200" stroke="#3a7bd5" stroke-width="1" stroke-dasharray="4,3"/>
+  <polygon points="80,197 80,203 72,200" fill="#3a7bd5"/>
+  <polygon points="320,197 320,203 328,200" fill="#3a7bd5"/>
+  <rect x="168" y="192" width="64" height="16" rx="4" fill="#1a2035cc"/>
+  <text x="200" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#7ab4ff">Custom Bore Size</text>
+
+  <!-- Label -->
+  <rect x="108" y="220" width="184" height="28" rx="6" fill="#1a2035cc"/>
+  <text x="200" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#e0e8ff" letter-spacing="1">ENCODER / SERVO COUPLING</text>
+  <text x="200" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#8ab0e0">Beam-Cut · Low Backlash · Clamp Hub</text>
+</svg>

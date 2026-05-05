@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400">
+  <defs>
+    <linearGradient id="bgBanner" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f4f6fa"/>
+    </linearGradient>
+    <linearGradient id="redEnc" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d43030"/>
+      <stop offset="50%" stop-color="#aa1818"/>
+      <stop offset="100%" stop-color="#780808"/>
+    </linearGradient>
+    <linearGradient id="beigeEnc" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d8cc9a"/>
+      <stop offset="100%" stop-color="#a89860"/>
+    </linearGradient>
+    <linearGradient id="pcbG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a5a2a"/>
+      <stop offset="100%" stop-color="#0e3018"/>
+    </linearGradient>
+    <filter id="cardShadow">
+      <feDropShadow dx="6" dy="12" stdDeviation="14" flood-color="#00000040"/>
+    </filter>
+    <filter id="gBanner">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="logoArc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e8a020"/>
+      <stop offset="50%" stop-color="#f5c040"/>
+      <stop offset="100%" stop-color="#e8a020"/>
+    </linearGradient>
+    <linearGradient id="connB" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4a5060"/>
+      <stop offset="100%" stop-color="#2a2e38"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="400" fill="url(#bgBanner)" rx="16"/>
+  <!-- Subtle grid pattern -->
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+    <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#e0e4ec" stroke-width="0.5"/>
+  </pattern>
+  <rect width="900" height="400" fill="url(#grid)" rx="16" opacity="0.5"/>
+
+  <!-- Top headline -->
+  <text x="450" y="58" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="32" font-weight="900" fill="#cc1818" letter-spacing="0.5">FERMATOR VVVF4+ Repair &amp; Service at very low cost.</text>
+
+  <!-- ===== LEFT PRODUCT: VVVF4+ PCB/flat unit (tilted slightly) ===== -->
+  <g transform="translate(155,130) rotate(-8)">
+    <!-- Main flat PCB enclosure (light blue/grey like the reference) -->
+    <rect x="-160" y="-55" width="320" height="110" rx="8" fill="#c8d8e8" filter="url(#cardShadow)"/>
+    <!-- Top highlight -->
+    <rect x="-160" y="-55" width="320" height="14" rx="8" fill="#e8f0f8"/>
+    <!-- Brand label area -->
+    <rect x="-150" y="-48" width="140" height="22" rx="3" fill="#e0eaf4"/>
+    <text x="-80" y="-32" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#1a3a6a" letter-spacing="1">AUTOMATION CONTROL</text>
+    <!-- Model badge -->
+    <rect x="-4" y="-48" width="80" height="22" rx="3" fill="#1a3a6a"/>
+    <text x="36" y="-32" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">VFS+</text>
+    <!-- CE mark -->
+    <text x="100" y="-32" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#4a6a8a">CE ⚡</text>
+    <!-- Connector row top -->
+    <rect x="-150" y="-20" width="300" height="18" rx="3" fill="#a8b8c8"/>
+    <text x="0" y="-7" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#2a3a4a">MOTOR TERMINALS</text>
+    <!-- PCB area -->
+    <rect x="-150" y="4" width="300" height="38" rx="3" fill="url(#pcbG)"/>
+    <!-- PCB traces -->
+    <line x1="-140" y1="16" x2="140" y2="16" stroke="#00aa44" stroke-width="1" opacity="0.6"/>
+    <line x1="-140" y1="26" x2="140" y2="26" stroke="#00aa44" stroke-width="1" opacity="0.6"/>
+    <line x1="-140" y1="36" x2="140" y2="36" stroke="#00aa44" stroke-width="1" opacity="0.6"/>
+    <!-- Capacitors -->
+    <ellipse cx="-110" cy="23" rx="7" ry="12" fill="#2a5a7a" stroke="#4a8aaa" stroke-width="1.5"/>
+    <ellipse cx="-90" cy="23" rx="7" ry="12" fill="#2a5a7a" stroke="#4a8aaa" stroke-width="1.5"/>
+    <ellipse cx="-70" cy="23" rx="7" ry="12" fill="#7a2a2a" stroke="#aa4a4a" stroke-width="1.5"/>
+    <!-- IGBT -->
+    <rect x="-50" y="8" width="36" height="30" rx="2" fill="#1a1a2a" stroke="#4a4a6a" stroke-width="1"/>
+    <text x="-32" y="26" text-anchor="middle" font-family="monospace" font-size="8" fill="#8888cc">IGBT</text>
+    <!-- MCU -->
+    <rect x="-6" y="8" width="32" height="30" rx="2" fill="#0a0a1a" stroke="#3a3a5a" stroke-width="1"/>
+    <text x="10" y="26" text-anchor="middle" font-family="monospace" font-size="7" fill="#6a8aaa">MCU</text>
+    <!-- Transformer -->
+    <rect x="34" y="8" width="28" height="30" rx="2" fill="#3a3a1a" stroke="#6a6a3a" stroke-width="1"/>
+    <text x="48" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#aaaa44">XFMR</text>
+    <!-- Connectors right side -->
+    <rect x="70" y="8" width="70" height="30" rx="2" fill="#0a1020"/>
+    <circle cx="80" cy="18" r="3" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+    <circle cx="92" cy="18" r="3" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+    <circle cx="104" cy="18" r="3" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+    <circle cx="116" cy="18" r="3" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+    <circle cx="128" cy="18" r="3" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+    <circle cx="80" cy="30" r="3" fill="#cc2222" stroke="#ff4444" stroke-width="1"/>
+    <circle cx="92" cy="30" r="3" fill="#1a1a1a" stroke="#4a4a4a" stroke-width="1"/>
+    <circle cx="104" cy="30" r="3" fill="#226622" stroke="#44aa44" stroke-width="1"/>
+    <circle cx="116" cy="30" r="3" fill="#226622" stroke="#44aa44" stroke-width="1"/>
+    <circle cx="128" cy="30" r="3" fill="#cc2222" stroke="#ff4444" stroke-width="1"/>
+    <!-- Status LEDs -->
+    <circle cx="-140" cy="23" r="5" fill="#00ff44" filter="url(#gBanner)"/>
+    <!-- Bottom edge -->
+    <rect x="-160" y="-55" width="320" height="110" rx="8" fill="none" stroke="#8a9aaa" stroke-width="2"/>
+  </g>
+
+  <!-- ===== RIGHT PRODUCT: VVVF4+ Smart box unit (red+beige, upright) ===== -->
+  <g transform="translate(640,155)">
+    <!-- Red top section -->
+    <rect x="-80" y="-120" width="160" height="100" rx="8" fill="url(#redEnc)" filter="url(#cardShadow)"/>
+    <rect x="-80" y="-120" width="160" height="14" rx="8" fill="#ffffff20"/>
+    <!-- Mounting flanges -->
+    <rect x="-94" y="-108" width="18" height="28" rx="3" fill="#8a1818"/>
+    <circle cx="-85" cy="-94" r="5" fill="#3a0808" stroke="#aa2222" stroke-width="1"/>
+    <rect x="76" y="-108" width="18" height="28" rx="3" fill="#8a1818"/>
+    <circle cx="85" cy="-94" r="5" fill="#3a0808" stroke="#aa2222" stroke-width="1"/>
+    <!-- Brand label -->
+    <rect x="-70" y="-112" width="90" height="20" rx="3" fill="#ffffff18"/>
+    <text x="-25" y="-98" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" letter-spacing="1">Fermator</text>
+    <!-- Model -->
+    <rect x="26" y="-112" width="44" height="20" rx="3" fill="#00000020"/>
+    <text x="48" y="-98" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#ffcccc">VVVF4+</text>
+    <!-- Status LEDs -->
+    <circle cx="-60" cy="-72" r="6" fill="#00ff44" filter="url(#gBanner)"/>
+    <text x="-60" y="-58" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#ffaaaa">PWR</text>
+    <circle cx="-40" cy="-72" r="6" fill="#ffaa00" filter="url(#gBanner)"/>
+    <text x="-40" y="-58" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#ffaaaa">RUN</text>
+    <circle cx="-20" cy="-72" r="6" fill="#ff2222" filter="url(#gBanner)"/>
+    <text x="-20" y="-58" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#ffaaaa">FLT</text>
+    <!-- Connector block -->
+    <rect x="4" y="-84" width="68" height="40" rx="3" fill="#5a0808"/>
+    <text x="38" y="-70" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#ffaaaa">ENCODER / MOTOR</text>
+    <rect x="10" y="-62" width="8" height="14" rx="2" fill="url(#connB)" stroke="#6a7080" stroke-width="1"/>
+    <rect x="22" y="-62" width="8" height="14" rx="2" fill="url(#connB)" stroke="#6a7080" stroke-width="1"/>
+    <rect x="34" y="-62" width="8" height="14" rx="2" fill="url(#connB)" stroke="#6a7080" stroke-width="1"/>
+    <rect x="46" y="-62" width="8" height="14" rx="2" fill="url(#connB)" stroke="#6a7080" stroke-width="1"/>
+    <rect x="58" y="-62" width="8" height="14" rx="2" fill="url(#connB)" stroke="#6a7080" stroke-width="1"/>
+    <!-- Red section edge -->
+    <rect x="-80" y="-120" width="160" height="100" rx="8" fill="none" stroke="#8a1818" stroke-width="2"/>
+
+    <!-- Beige/PCB bottom section -->
+    <rect x="-80" y="-20" width="160" height="120" rx="8" fill="url(#beigeEnc)" filter="url(#cardShadow)"/>
+    <!-- PCB inside -->
+    <rect x="-68" y="-8" width="136" height="90" rx="4" fill="url(#pcbG)"/>
+    <!-- PCB traces -->
+    <line x1="-60" y1="10" x2="60" y2="10" stroke="#00aa44" stroke-width="1" opacity="0.5"/>
+    <line x1="-60" y1="24" x2="60" y2="24" stroke="#00aa44" stroke-width="1" opacity="0.5"/>
+    <line x1="-60" y1="38" x2="60" y2="38" stroke="#00aa44" stroke-width="1" opacity="0.5"/>
+    <line x1="-60" y1="52" x2="60" y2="52" stroke="#00aa44" stroke-width="1" opacity="0.5"/>
+    <!-- Capacitors -->
+    <ellipse cx="-48" cy="30" rx="8" ry="14" fill="#2a5a7a" stroke="#4a8aaa" stroke-width="1.5"/>
+    <ellipse cx="-28" cy="30" rx="8" ry="14" fill="#2a5a7a" stroke="#4a8aaa" stroke-width="1.5"/>
+    <ellipse cx="-8" cy="30" rx="8" ry="14" fill="#7a2a2a" stroke="#aa4a4a" stroke-width="1.5"/>
+    <!-- IGBT module -->
+    <rect x="10" y="10" width="30" height="40" rx="2" fill="#1a1a2a" stroke="#4a4a6a" stroke-width="1"/>
+    <text x="25" y="33" text-anchor="middle" font-family="monospace" font-size="8" fill="#8888cc">IGBT</text>
+    <!-- MCU -->
+    <rect x="46" y="10" width="28" height="28" rx="2" fill="#0a0a1a" stroke="#3a3a5a" stroke-width="1"/>
+    <text x="60" y="27" text-anchor="middle" font-family="monospace" font-size="7" fill="#6a8aaa">ARM</text>
+    <!-- CE mark -->
+    <text x="56" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#8a7030">CE</text>
+    <!-- Control terminals bottom -->
+    <rect x="-68" y="72" width="136" height="12" rx="3" fill="#7a6830"/>
+    <text x="0" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#e8d890">CONTROL TERMINALS</text>
+    <!-- Beige edge -->
+    <rect x="-80" y="-20" width="160" height="120" rx="8" fill="none" stroke="#8a7030" stroke-width="2"/>
+  </g>
+
+  <!-- ===== JJ SOLUTIONS LOGO (center, like reference) ===== -->
+  <g transform="translate(450,230)">
+    <!-- Outer circle -->
+    <circle cx="0" cy="0" r="52" fill="#ffffff" stroke="#e0e4ec" stroke-width="2" filter="url(#cardShadow)"/>
+    <!-- Orange arc top -->
+    <path d="M -40,-30 A 50,50 0 0,1 40,-30" fill="none" stroke="url(#logoArc)" stroke-width="8" stroke-linecap="round"/>
+    <!-- Blue arc bottom -->
+    <path d="M -40,10 A 50,50 0 0,0 40,10" fill="none" stroke="#1a4a9a" stroke-width="8" stroke-linecap="round"/>
+    <!-- JJ text -->
+    <text x="0" y="-4" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="22" font-weight="900" fill="#1a4a9a">JJ</text>
+    <!-- SOLUTIONS text -->
+    <text x="0" y="14" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#e8a020" letter-spacing="2">SOLUTIONS</text>
+    <!-- AHMEDABAD text -->
+    <text x="0" y="26" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#4a6a9a" letter-spacing="1">AHMEDABAD</text>
+  </g>
+
+  <!-- Bottom text block -->
+  <text x="450" y="318" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="22" font-weight="900" fill="#1a1a1a" letter-spacing="1">FERMATOR VVVF4+ AND VVVF5+ MODEL</text>
+  <text x="450" y="348" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="22" font-weight="900" fill="#1a1a1a" letter-spacing="1">SERVICE AND REPAIR @ JJ SOLUTIONS</text>
+
+  <!-- Decorative corner accents -->
+  <rect x="16" y="16" width="40" height="4" rx="2" fill="#cc1818" opacity="0.4"/>
+  <rect x="16" y="16" width="4" height="40" rx="2" fill="#cc1818" opacity="0.4"/>
+  <rect x="844" y="16" width="40" height="4" rx="2" fill="#cc1818" opacity="0.4"/>
+  <rect x="880" y="16" width="4" height="40" rx="2" fill="#cc1818" opacity="0.4"/>
+  <rect x="16" y="380" width="40" height="4" rx="2" fill="#1a4a9a" opacity="0.4"/>
+  <rect x="16" y="344" width="4" height="40" rx="2" fill="#1a4a9a" opacity="0.4"/>
+  <rect x="844" y="380" width="40" height="4" rx="2" fill="#1a4a9a" opacity="0.4"/>
+  <rect x="880" y="344" width="4" height="40" rx="2" fill="#1a4a9a" opacity="0.4"/>
+</svg>

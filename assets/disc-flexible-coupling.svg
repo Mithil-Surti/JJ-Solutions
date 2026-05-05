@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <radialGradient id="hubGrad" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#d8dde6"/>
+      <stop offset="40%" stop-color="#9aa3b0"/>
+      <stop offset="100%" stop-color="#4a5260"/>
+    </radialGradient>
+    <radialGradient id="discGrad" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#c8cdd6"/>
+      <stop offset="50%" stop-color="#7a8494"/>
+      <stop offset="100%" stop-color="#3a4050"/>
+    </radialGradient>
+    <radialGradient id="boreGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a1e28"/>
+      <stop offset="100%" stop-color="#0a0c12"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="4" dy="8" stdDeviation="8" flood-color="#00000066"/>
+    </filter>
+    <filter id="innerShadow">
+      <feOffset dx="0" dy="2"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <linearGradient id="shaftGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5a6070"/>
+      <stop offset="30%" stop-color="#c0c8d4"/>
+      <stop offset="60%" stop-color="#8a9098"/>
+      <stop offset="100%" stop-color="#4a5060"/>
+    </linearGradient>
+    <linearGradient id="keyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b0b8c4"/>
+      <stop offset="100%" stop-color="#606878"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f0f2f5" rx="12"/>
+  <rect width="400" height="300" fill="url(#bgPattern)" rx="12" opacity="0.3"/>
+
+  <!-- Ground shadow -->
+  <ellipse cx="200" cy="268" rx="110" ry="14" fill="#00000022"/>
+
+  <!-- Left shaft -->
+  <rect x="30" y="133" width="72" height="34" rx="4" fill="url(#shaftGrad)" filter="url(#shadow)"/>
+  <rect x="30" y="138" width="72" height="4" rx="1" fill="#ffffff33"/>
+  <!-- Keyway on left shaft -->
+  <rect x="68" y="133" width="14" height="8" rx="2" fill="url(#keyGrad)"/>
+
+  <!-- Right shaft -->
+  <rect x="298" y="133" width="72" height="34" rx="4" fill="url(#shaftGrad)" filter="url(#shadow)"/>
+  <rect x="298" y="138" width="72" height="4" rx="1" fill="#ffffff33"/>
+  <!-- Keyway on right shaft -->
+  <rect x="318" y="133" width="14" height="8" rx="2" fill="url(#keyGrad)"/>
+
+  <!-- Left hub body -->
+  <ellipse cx="138" cy="150" rx="52" ry="52" fill="url(#hubGrad)" filter="url(#shadow)"/>
+  <ellipse cx="138" cy="150" rx="52" ry="52" fill="none" stroke="#ffffff22" stroke-width="1"/>
+  <!-- Hub face highlight -->
+  <ellipse cx="130" cy="138" rx="28" ry="20" fill="#ffffff18"/>
+  <!-- Hub bore -->
+  <ellipse cx="138" cy="150" rx="18" ry="18" fill="url(#boreGrad)"/>
+  <ellipse cx="138" cy="150" rx="18" ry="18" fill="none" stroke="#ffffff33" stroke-width="1.5"/>
+  <!-- Keyway slot -->
+  <rect x="129" y="132" width="18" height="10" rx="2" fill="#1a1e28"/>
+  <!-- Bolt holes on left hub -->
+  <circle cx="138" cy="108" r="5" fill="url(#boreGrad)" stroke="#ffffff44" stroke-width="1"/>
+  <circle cx="172" cy="128" r="5" fill="url(#boreGrad)" stroke="#ffffff44" stroke-width="1"/>
+  <circle cx="172" cy="172" r="5" fill="url(#boreGrad)" stroke="#ffffff44" stroke-width="1"/>
+  <circle cx="138" cy="192" r="5" fill="url(#boreGrad)" stroke="#ffffff44" stroke-width="1"/>
+  <circle cx="104" cy="172" r="5" fill="url(#boreGrad)" stroke="#ffffff44" stroke-width="1"/>
+  <circle cx="104" cy="128" r="5" fill="url(#boreGrad)" stroke="#ffffff44" stroke-width="1"/>
+  <!-- Hub edge ring -->
+  <ellipse cx="138" cy="150" rx="52" ry="52" fill="none" stroke="#6a7280" stroke-width="2.5"/>
+
+  <!-- Disc pack (center) -->
+  <ellipse cx="200" cy="150" rx="28" ry="28" fill="url(#discGrad)" filter="url(#shadow)"/>
+  <ellipse cx="200" cy="150" rx="28" ry="28" fill="none" stroke="#8a9298" stroke-width="2"/>
+  <!-- Disc pack detail lines -->
+  <line x1="200" y1="122" x2="200" y2="178" stroke="#ffffff22" stroke-width="1"/>
+  <line x1="172" y1="150" x2="228" y2="150" stroke="#ffffff22" stroke-width="1"/>
+  <ellipse cx="200" cy="150" rx="14" ry="14" fill="#3a4050" stroke="#ffffff33" stroke-width="1"/>
+  <!-- Disc bolts -->
+  <circle cx="200" cy="126" r="4" fill="#8a9298" stroke="#ffffff55" stroke-width="1"/>
+  <circle cx="222" cy="162" r="4" fill="#8a9298" stroke="#ffffff55" stroke-width="1"/>
+  <circle cx="178" cy="162" r="4" fill="#8a9298" stroke="#ffffff55" stroke-width="1"/>
+
+  <!-- Right hub body -->
+  <ellipse cx="262" cy="150" rx="52" ry="52" fill="url(#hubGrad)" filter="url(#shadow)"/>
+  <ellipse cx="262" cy="150" rx="52" ry="52" fill="none" stroke="#ffffff22" stroke-width="1"/>
+  <!-- Hub face highlight -->
+  <ellipse cx="254" cy="138" rx="28" ry="20" fill="#ffffff18"/>
+  <!-- Hub bore -->
+  <ellipse cx="262" cy="150" rx="18" ry="18" fill="url(#boreGrad)"/>
+  <ellipse cx="262" cy="150" rx="18" ry="18" fill="none" stroke="#ffffff33" stroke-width="1.5"/>
+  <!-- Keyway slot -->
+  <rect x="253" y="132" width="18" height="10" rx="2" fill="#1a1e28"/>
+  <!-- Bolt holes on right hub -->
+  <circle cx="262" cy="108" r="5" fill="url(#boreGrad)" stroke="#ffffff44" stroke-width="1"/>
+  <circle cx="296" cy="128" r="5" fill="url(#boreGrad)" stroke="#ffffff44" stroke-width="1"/>
+  <circle cx="296" cy="172" r="5" fill="url(#boreGrad)" stroke="#ffffff44" stroke-width="1"/>
+  <circle cx="262" cy="192" r="5" fill="url(#boreGrad)" stroke="#ffffff44" stroke-width="1"/>
+  <circle cx="228" cy="172" r="5" fill="url(#boreGrad)" stroke="#ffffff44" stroke-width="1"/>
+  <circle cx="228" cy="128" r="5" fill="url(#boreGrad)" stroke="#ffffff44" stroke-width="1"/>
+  <!-- Hub edge ring -->
+  <ellipse cx="262" cy="150" rx="52" ry="52" fill="none" stroke="#6a7280" stroke-width="2.5"/>
+
+  <!-- Label -->
+  <rect x="120" y="222" width="160" height="28" rx="6" fill="#1a2035cc"/>
+  <text x="200" y="241" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#e0e8ff" letter-spacing="1">DISC FLEXIBLE COUPLING</text>
+</svg>

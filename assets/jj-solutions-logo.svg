@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 170" width="300" height="170">
+  <defs>
+    <path id="t1" d="M 20,150 A 140,140 0 0,1 280,150"/>
+    <path id="t2" d="M 58,150 A 102,102 0 0,1 242,150"/>
+  </defs>
+
+  <!-- JJ SOLUTIONS - bold orange curved text -->
+  <text font-family="'Arial Black',Arial,sans-serif" font-weight="900" font-size="38" fill="#f47920">
+    <textPath href="#t1" startOffset="50%" text-anchor="middle">JJ SOLUTIONS</textPath>
+  </text>
+
+  <!-- AHMEDABAD - bold blue curved text -->
+  <text font-family="'Arial Black',Arial,sans-serif" font-weight="900" font-size="20" fill="#2e4fa3" letter-spacing="3">
+    <textPath href="#t2" startOffset="50%" text-anchor="middle">AHMEDABAD</textPath>
+  </text>
+</svg>

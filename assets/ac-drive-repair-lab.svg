@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="driveBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2a3040"/>
+      <stop offset="100%" stop-color="#181c28"/>
+    </linearGradient>
+    <linearGradient id="driveTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3a4258"/>
+      <stop offset="100%" stop-color="#252a3a"/>
+    </linearGradient>
+    <linearGradient id="pcbGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a4a2a"/>
+      <stop offset="100%" stop-color="#0e2e18"/>
+    </linearGradient>
+    <linearGradient id="benchGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c8a870"/>
+      <stop offset="100%" stop-color="#9a7840"/>
+    </linearGradient>
+    <filter id="ds3">
+      <feDropShadow dx="4" dy="8" stdDeviation="8" flood-color="#00000066"/>
+    </filter>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="screenGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00ff88"/>
+      <stop offset="100%" stop-color="#004422"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="400" height="300" fill="#1a1e2a" rx="12"/>
+  <!-- Bench surface -->
+  <rect x="0" y="220" width="400" height="80" rx="0" fill="url(#benchGrad)" opacity="0.6"/>
+  <rect x="0" y="220" width="400" height="4" fill="#e0b870" opacity="0.5"/>
+
+  <!-- Main AC Drive unit -->
+  <rect x="60" y="60" width="180" height="160" rx="8" fill="url(#driveBody)" filter="url(#ds3)"/>
+  <!-- Drive top panel -->
+  <rect x="60" y="60" width="180" height="40" rx="8" fill="url(#driveTop)"/>
+  <rect x="60" y="92" width="180" height="8" fill="#1a1e28"/>
+
+  <!-- Brand label area -->
+  <rect x="72" y="68" width="100" height="18" rx="3" fill="#0a0e18"/>
+  <text x="122" y="81" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#4a9eff" letter-spacing="2">DELTA VFD</text>
+  <!-- Model text -->
+  <text x="185" y="81" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#6a8aaa">VFD-E</text>
+
+  <!-- Display screen -->
+  <rect x="72" y="108" width="80" height="44" rx="4" fill="#0a1a0e"/>
+  <rect x="74" y="110" width="76" height="40" rx="3" fill="url(#screenGrad)" opacity="0.85"/>
+  <!-- Display content -->
+  <text x="112" y="126" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#00ff88" filter="url(#glow)">50.0</text>
+  <text x="112" y="140" text-anchor="middle" font-family="monospace" font-size="8" fill="#00cc66">Hz  RUN</text>
+  <!-- Screen reflection -->
+  <rect x="74" y="110" width="76" height="12" rx="3" fill="#ffffff10"/>
+
+  <!-- Control buttons -->
+  <circle cx="176" cy="118" r="7" fill="#cc2222" stroke="#ff4444" stroke-width="1"/>
+  <text x="176" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#ffffff">STOP</text>
+  <circle cx="196" cy="118" r="7" fill="#226622" stroke="#44aa44" stroke-width="1"/>
+  <text x="196" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#ffffff">RUN</text>
+  <!-- Navigation buttons -->
+  <rect x="168" y="130" width="14" height="10" rx="2" fill="#2a3040" stroke="#4a5464" stroke-width="1"/>
+  <text x="175" y="139" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#8ab0e0">▲</text>
+  <rect x="186" y="130" width="14" height="10" rx="2" fill="#2a3040" stroke="#4a5464" stroke-width="1"/>
+  <text x="193" y="139" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#8ab0e0">▼</text>
+  <rect x="168" y="144" width="14" height="10" rx="2" fill="#2a3040" stroke="#4a5464" stroke-width="1"/>
+  <text x="175" y="153" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#8ab0e0">◄</text>
+  <rect x="186" y="144" width="14" height="10" rx="2" fill="#2a3040" stroke="#4a5464" stroke-width="1"/>
+  <text x="193" y="153" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#8ab0e0">►</text>
+
+  <!-- Terminal block area -->
+  <rect x="72" y="162" width="156" height="40" rx="3" fill="#0e1218"/>
+  <text x="150" y="174" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#6a8aaa">POWER TERMINALS</text>
+  <!-- Terminal screws -->
+  <circle cx="88" cy="186" r="5" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+  <text x="88" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#c0c8d4">R</text>
+  <circle cx="106" cy="186" r="5" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+  <text x="106" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#c0c8d4">S</text>
+  <circle cx="124" cy="186" r="5" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+  <text x="124" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#c0c8d4">T</text>
+  <circle cx="148" cy="186" r="5" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+  <text x="148" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#c0c8d4">U</text>
+  <circle cx="166" cy="186" r="5" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+  <text x="166" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#c0c8d4">V</text>
+  <circle cx="184" cy="186" r="5" fill="#5a6474" stroke="#8a9298" stroke-width="1"/>
+  <text x="184" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#c0c8d4">W</text>
+  <circle cx="208" cy="186" r="5" fill="#3a6a3a" stroke="#4aaa4a" stroke-width="1"/>
+  <text x="208" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#88ff88">⏚</text>
+
+  <!-- Drive body edge -->
+  <rect x="60" y="60" width="180" height="160" rx="8" fill="none" stroke="#3a4464" stroke-width="2"/>
+
+  <!-- Multimeter on bench -->
+  <rect x="268" y="130" width="90" height="110" rx="8" fill="#1e2230" filter="url(#ds3)"/>
+  <rect x="268" y="130" width="90" height="30" rx="8" fill="#252a3a"/>
+  <text x="313" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="700" fill="#4a9eff">MULTIMETER</text>
+  <!-- Meter display -->
+  <rect x="276" y="164" width="74" height="32" rx="3" fill="#0a1a0e"/>
+  <text x="313" y="185" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#00ff88" filter="url(#glow)">612V</text>
+  <!-- Meter dial -->
+  <circle cx="313" cy="218" r="14" fill="#2a3040" stroke="#4a5464" stroke-width="2"/>
+  <line x1="313" y1="218" x2="313" y2="207" stroke="#ff4444" stroke-width="2"/>
+  <circle cx="313" cy="218" r="3" fill="#8a9298"/>
+  <!-- Probe leads -->
+  <line x1="290" y1="240" x2="270" y2="270" stroke="#cc2222" stroke-width="2"/>
+  <line x1="336" y1="240" x2="356" y2="270" stroke="#1a1a1a" stroke-width="2"/>
+  <circle cx="270" cy="270" r="4" fill="#cc2222"/>
+  <circle cx="356" cy="270" r="4" fill="#1a1a1a"/>
+
+  <!-- PCB board on bench -->
+  <rect x="62" y="228" width="178" height="50" rx="4" fill="url(#pcbGrad)" opacity="0.9"/>
+  <!-- PCB traces -->
+  <line x1="80" y1="240" x2="220" y2="240" stroke="#00aa44" stroke-width="1" opacity="0.6"/>
+  <line x1="80" y1="252" x2="220" y2="252" stroke="#00aa44" stroke-width="1" opacity="0.6"/>
+  <line x1="80" y1="264" x2="220" y2="264" stroke="#00aa44" stroke-width="1" opacity="0.6"/>
+  <!-- Capacitors on PCB -->
+  <ellipse cx="100" cy="248" rx="6" ry="10" fill="#3a6a8a" stroke="#5a9aba" stroke-width="1"/>
+  <ellipse cx="120" cy="248" rx="6" ry="10" fill="#3a6a8a" stroke="#5a9aba" stroke-width="1"/>
+  <ellipse cx="140" cy="248" rx="6" ry="10" fill="#8a3a3a" stroke="#ba5a5a" stroke-width="1"/>
+  <!-- IC chip -->
+  <rect x="160" y="238" width="24" height="18" rx="2" fill="#1a1a2a" stroke="#4a4a6a" stroke-width="1"/>
+  <text x="172" y="250" text-anchor="middle" font-family="monospace" font-size="6" fill="#6a8aaa">IGBT</text>
+  <!-- Resistors -->
+  <rect x="196" y="244" width="16" height="8" rx="2" fill="#8a6a2a" stroke="#aa8a4a" stroke-width="1"/>
+  <rect x="196" y="256" width="16" height="8" rx="2" fill="#6a4a8a" stroke="#8a6aaa" stroke-width="1"/>
+
+  <!-- Status LED indicators on drive -->
+  <circle cx="220" cy="72" r="4" fill="#00ff44" filter="url(#glow)"/>
+  <circle cx="232" cy="72" r="4" fill="#ff4400" filter="url(#glow)"/>
+  <text x="220" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#6a8aaa">PWR</text>
+  <text x="232" y="88" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#6a8aaa">FLT</text>
+
+  <!-- Label -->
+  <rect x="268" y="60" width="110" height="60" rx="6" fill="#0a0e18cc"/>
+  <text x="323" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#4a9eff">AC DRIVE</text>
+  <text x="323" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#4a9eff">REPAIR LAB</text>
+  <text x="323" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#6a8aaa">Component Level</text>
+</svg>
